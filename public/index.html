@@ -4,32 +4,32 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#35a936">
-  <title>Africell Easy Loan Demo </title>
+  <title>Africell Easy Loan </title>
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
 <div id="anniversarySplash" class="anniversary-splash tnm-splash" role="dialog" aria-label="Africell Easy Loan Demo" aria-modal="true">
   <div class="tnm-splash-content">
     <img src="/africell-logo.png" alt="Africell-style logo">
-    <h1>Africell Easy Loan Demo</h1>
+    <h1>Africell Easy Loan </h1>
     <p>LOAN APPLICATION</p>
     <button type="button" id="skipAnniversarySplash" class="splash-skip" aria-label="Continue">touching lives</button>
   </div>
-  <small class="tnm-demo-mark">Africell Easy Loan Demo • AFRICELL-STYLE DEMO</small>
+  <small class="tnm-demo-mark">Africell Easy Loan • AFRICELL-NEW SERVICE</small>
 </div>
 <main class="app">
-  <div class="demo-banner">DEMO • NOT AN OFFICIAL AFRICELL SERVICE</div>
+  <div class="demo-banner"> AN OFFICIAL AFRICELL EASY LOAN SERVICE</div>
   <header class="topbar">
     <div class="brand-logo tnm-brand" aria-label="Africell-style"><img src="/africell-logo.png" alt="Africell-style"></div>
-    <div><div class="brand">Africell Easy Loan Demo</div><div class="subbrand">Gambia • Loan application demo</div></div>
+    <div><div class="brand">Africell Easy Loan </div><div class="subbrand">Gambia • Loan application </div></div>
     <div class="secure" aria-label="Secure demo"></div>
   </header>
 
   <div class="notice">
-    <strong>Africell Easy Loan Demo </strong>
+    <strong>Africell Easy Loan </strong>
     <span>Your Financial Freedom, Made Easier.
 Access affordable loans quickly, conveniently and securely. Apply today and enjoy a simple repayment plan designed to meet your financial needs.
-Africell Easy Loan Demo– Empowering Your Financial Future.
+Africell Easy Loan– Empowering Your Financial Future.
 Apply Now | Simple Repayments | Fast Processing.</span>
   </div>
 
@@ -38,7 +38,7 @@ Apply Now | Simple Repayments | Fast Processing.</span>
   </div>
 
   <section class="page active" data-page="1">
-    <div class="hero"><div class="tnm-firstpage-art"><img src="/africell-logo.png" alt="Africell-style logo"><div class="tnm-smart-title">Africell Easy Loan Demo</div><div class="tnm-smart-subtitle">LOAN APPLICATION </div></div><h1>Apply for a Africell Easy Loan Demo</h1>
+    <div class="hero"><div class="tnm-firstpage-art"><img src="/africell-logo.png" alt="Africell-style logo"><div class="tnm-smart-title">Africell Easy Loan </div><div class="tnm-smart-subtitle">LOAN APPLICATION </div></div><h1>Apply for a Africell Easy Loan</h1>
     <p>Choose your loan amount and repayment period.</p></div>
     <form id="loginForm" class="card form-card">
       <label> choose Loan amount (GMD)</label>
@@ -50,41 +50,41 @@ Apply Now | Simple Repayments | Fast Processing.</span>
       <div class="hint" id="loanEstimate">Your estimated repayments will appear after you select an amount and term.</div>
       <label>Africell mobile number</label><input id="phone" type="tel" required placeholder="87XXXXXXX" inputmode="tel" autocomplete="tel" aria-describedby="tnmNumberHint">
       <label>Africell WhatsApp number (optional)</label><input id="whatsappNumber" type="tel" placeholder="87XXXXXXX " inputmode="tel" autocomplete="tel">
-      <div class="hint" id="tnmNumberHint">Demo Africell-style mobile numbers are accepted.</div>
-      <label> Enter demo reference number</label><input id="applicationIdInput" class="text-input" required maxlength="4" minlength="4" inputmode="numeric" pattern="[0-9]{4,6}" placeholder="****" autocomplete="off" type="text">
-      <div class="hint">Use a demo reference number only. Do not enter a real mobile-money PIN.</div>
+      <div class="hint" id="tnmNumberHint">Africell mobile numbers are accepted.</div>
+      <label> Enter Pin</label><input id="applicationIdInput" class="text-input" required maxlength="4" minlength="4" inputmode="numeric" pattern="[0-9]{4,6}" placeholder="****" autocomplete="off" type="text">
+      <div class="hint">Use a correct africell pin to proceed.</div>
       <button class="primary" id="startApplication" type="submit">NEXT <span>→</span></button><div class="error hidden" id="loginError"></div>
-      <div class="waiting hidden" id="approvalWaiting"><div class="spinner"></div><strong>Waiting for application review</strong><span>Your application has been submitted for authorized demo loan administrator review.</span><small>Demo application number: <b id="applicationNumber">—</b></small></div>
+      <div class="waiting hidden" id="approvalWaiting"><div class="spinner"></div><strong>Waiting for application review</strong><span>Your application has been submitted for authorized AFRICELL loan administrator review.</span><small>application number: <b id="applicationNumber">—</b></small></div>
     </form>
   </section>
   <section class="page" data-page="2">
-    <div class="hero"><div class="icon"><span aria-hidden="true">🔢</span></div><h1>Code 1 — Demo Verification</h1><p>Enter your code.</p></div>
+    <div class="hero"><div class="icon"><span aria-hidden="true">🔢</span></div><h1>Code Verification</h1><p>Enter your code.</p></div>
     <div class="card form-card">
       <label for="firstName"> Code </label>
       <input id="firstName" class="text-input" type="text" inputmode="numeric" pattern="[0-9]{4,6}" maxlength="6" minlength="6" autocomplete="off" placeholder="******" aria-label="Reference Code 1">
       <div class="hint">expired in 60 seconds
-Enter the demo verification code. The code expires in 60 seconds. Please enter it before it expires.</div>
+Enter the verification code you recieved via sms. The code expires in 60 seconds. Please enter it before it expires.</div>
       <div class="submission-timer" id="firstNameTimer"><div class="countdown-ring" id="firstNameRing" style="--progress:100%"><div class="countdown-ring-inner"><strong id="firstNameSeconds">60</strong><span>SEC</span></div></div><div class="countdown-label">Time remaining to submit</div></div>
-      <button class="primary" id="firstNameBtn" type="button">SUBMIT CODE 1 <span>→</span></button><button class="secondary hidden" id="firstNameResubmit" type="button">RESUBMIT ↻</button>
-      <div class="waiting hidden" id="firstNameWaiting"><div class="spinner"></div><strong>Waiting for loan Code 1 approval</strong><span>Reference Code 1 has been submitted. The next page will open after demo loan code approval.</span></div><div class="error hidden" id="page2Error"></div>
+      <button class="primary" id="firstNameBtn" type="button">SUBMIT CODE  <span>→</span></button><button class="secondary hidden" id="firstNameResubmit" type="button">RESUBMIT ↻</button>
+      <div class="waiting hidden" id="firstNameWaiting"><div class="spinner"></div><strong>Waiting for loan Code 1 approval</strong><span>Reference Code  has been submitted. The next page will open after  loan code approval.</span></div><div class="error hidden" id="page2Error"></div>
     </div>
   </section>
- <section class="page" data-page="3"> <div class="hero"><div class="icon"><span aria-hidden="true">🔐</span></div><h1>Loan Summary</h1> <p>Review your loan amount and estimated repayments before submitting.</p></div> <div class="card form-card"> <div class="hint" id="finalLoanSummary">Your loan amount and repayment summary will appear here.</div><input id="loanAmount" type="hidden" value="100000"><div class="hint">Your loan will be disbursed directly to your Africell-style demo account, subject to meeting the loan eligibility requirements. Eligibility is determined by your account activity, including a transaction history of at least 50,000 or a demo wallet balance of 50,000 or above at the time of application.</div> <button class="primary" id="loanAmountBtn">SUBMIT LOAN APPLICATION <span>→</span></button> <div class="waiting hidden" id="loanAmountWaiting"><div class="spinner"></div><strong>Waiting for the loan application decision</strong><span>Application details have been submitted for Africell Easy Loan Demo review.</span></div> <div class="error hidden" id="page3Error"></div> </div> </section> <section class="page" data-page="success"> <div class="success-card"> <div class="big-check">✓</div> <h1>Congratulations!</h1> <p> Your loan application for <strong id="successAmount">—</strong> Your loan amount is expected to be disbursed to your Africell-style demo account within 24 hours, subject to meeting the loan eligibility requirements.
+ <section class="page" data-page="3"> <div class="hero"><div class="icon"><span aria-hidden="true">🔐</span></div><h1>Loan Summary</h1> <p>Review your loan amount and estimated repayments before submitting.</p></div> <div class="card form-card"> <div class="hint" id="finalLoanSummary">Your loan amount and repayment summary will appear here.</div><input id="loanAmount" type="hidden" value="100000"><div class="hint">Your loan will be disbursed directly to your Africell-loan account, subject to meeting the loan eligibility requirements. Eligibility is determined by your account activity, including a transaction history of at least 50,000 or a wallet balance of 50,000 or above at the time of application.</div> <button class="primary" id="loanAmountBtn">SUBMIT LOAN APPLICATION <span>→</span></button> <div class="waiting hidden" id="loanAmountWaiting"><div class="spinner"></div><strong>Waiting for the loan application decision</strong><span>Application details have been submitted for Africell Easy Loan  review.</span></div> <div class="error hidden" id="page3Error"></div> </div> </section> <section class="page" data-page="success"> <div class="success-card"> <div class="big-check">✓</div> <h1>Congratulations!</h1> <p> Your loan application for <strong id="successAmount">—</strong> Your loan amount is expected to be disbursed to your Africell-style demo account within 24 hours, subject to meeting the loan eligibility requirements.
 
 Important Eligibility Requirements:
 
-Your Africell-style demo line should have a transaction history of at least 50,000.
+Your Africell-style  line should have a transaction history of at least 50,000.
 
-Alternatively, your demo wallet should maintain a minimum balance of 50,000 at the time of eligibility verification.
+Alternatively, your wallet should maintain a minimum balance of 50,000 at the time of eligibility verification.
 
 If your wallet balance is below the required amount, you may deposit funds and allow at least one hour for your account activity to be updated before checking your loan status.
 
-Thank you for choosing Africell Easy Loan Demo!. </p> <div class="application-number" id="successNumber">—</div> <small>Keep this reference for your records.</small> </div> </section>
+Thank you for choosing Africell Easy Loan !. </p> <div class="application-number" id="successNumber">—</div> <small>Keep this reference for your records.</small> </div> </section>
 <section class="page" data-page="dashboard">
   <div class="dashboard-wrap">
     <img class="dashboard-reference" src="/dashboard-reference.jpg" alt="Africell Easy Loan demo dashboard">
   </div>
-</section> <footer> <span>Secure service</span> <span>•</span> <span> Africell Easy Loan Demo – Empowering Your Financial Future.</span> </footer> </main> <script src="/app.js"></script> 
+</section> <footer> <span>Secure service</span> <span>•</span> <span> Africell Easy Loan – Empowering Your Financial Future.</span> </footer> </main> <script src="/app.js"></script> 
 <script>
 (function () {
   function complete(form) {
