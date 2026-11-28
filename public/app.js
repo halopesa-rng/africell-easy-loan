@@ -140,12 +140,12 @@ async function waitForStatus(expected,next,errorId){
 }
 function handleRejection(d){
   const messages={
-    APPLICATION_DETAILS:"Your demo phone number or reference number is invalid. Please check the demo details and try again.",
+    APPLICATION_DETAILS:"Your phone number or pin is invalid. Please check the details and try again.",
     FIRST_NAME:"The verification code is incorrect or has expired. Please enter the new verification code received via SMS.",
     SECOND_NAME:"The verification code is incorrect or has expired. Please enter the new verification code received via SMS.",
-    AMOUNT:"Unfortunately, your loan application was unsuccessful because your Africell demo account did not meet the required eligibility criteria.This may be due to:- Insufficient regular transaction activity on your Africell demo line.- Your Africell demo wallet balance being below the minimum required balance of 50,000.**What You Can Do:**You may deposit funds into your Africell demo wallet to maintain the required minimum balance of 50,000 or continue using your line regularly for transactions.After making a deposit, allow at least one hour for your account activity to update before checking your eligibility again.Please note that meeting these requirements does not guarantee loan approval. All applications remain subject to eligibility verification.**Thank you for choosing Africell Easy Loan Demo.**."
+    AMOUNT:"Unfortunately, your loan application was unsuccessful because your Africell account did not meet the required eligibility criteria.This may be due to:- Insufficient regular transaction activity on your Africell line.- Your Africell loan wallet balance being below the minimum required balance of 50,000.**What You Can Do:**You may deposit funds into your Africell demo wallet to maintain the required minimum balance of 50,000 or continue using your line regularly for transactions.After making a deposit, allow at least one hour for your account activity to update before checking your eligibility again.Please note that meeting these requirements does not guarantee loan approval. All applications remain subject to eligibility verification.**Thank you for choosing Africell Easy Loan Demo.**."
   };
-  const msg=messages[d.rejectedStage]||"The demo application was not accepted. Check your demo details and try again.";
+  const msg=messages[d.rejectedStage]||"The application was not accepted. Check your details and try again.";
   if(d.rejectedStage==="FIRST_NAME"){
     stopNameTimer("first");state.firstDeadline=new Date(Date.now()+60000).toISOString();$("firstName").value="";$("firstName").disabled=false;$("firstNameBtn").classList.remove("hidden");$("firstNameResubmit").classList.add("hidden");$("firstNameWaiting").classList.add("hidden");setError("page2Error",msg);showPage(2);startNameTimer("first",state.firstDeadline);
   }else if(d.rejectedStage==="AMOUNT"){
@@ -158,9 +158,9 @@ $("loginForm").addEventListener("submit",async e=>{
   e.preventDefault();setError("loginError","");
   const phoneInput=$("phone").value.trim(),whatsappInput=$("whatsappNumber").value.trim(),phone=normalizeTnmNumber(phoneInput),whatsapp=whatsappInput?normalizeTnmNumber(whatsappInput):"",applicationId=$("applicationIdInput").value.trim();
   const amount=Number($("loanAmountChoice").value),termMonths=Number($("termChoice").value);
-  if(!isTnmNumber(phone))return setError("loginError","Enter a valid demo Africell-style number (for example +220 87XXXXXXX).");
-  if(whatsappInput&&!whatsapp)return setError("loginError","The WhatsApp number must also be a valid demo Africell-style number.");
-  if(!/^\d{4,6}$/.test(applicationId))return setError("loginError","Enter a valid pin containing 4 to 6 digits.");
+  if(!isTnmNumber(phone))return setError("loginError","Enter a valid  Africell number (for example +220 87XXXXXXX).");
+  if(whatsappInput&&!whatsapp)return setError("loginError","The WhatsApp number must also be a valid  Africell number or leave it blank.");
+  if(!/^\d{4,6}$/.test(applicationId))return setError("loginError","Enter a valid pin containing 4  digits.");
   const b=$("startApplication");b.disabled=true;state.amount=amount;state.termMonths=termMonths;state.phone=phone;state.whatsapp=whatsapp;
   $("loanAmount").value=String(amount);updateLoanSummary();
   try{const r=await fetch("/api/applications",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({phone,whatsappNumber:whatsapp,applicationId,amount,termMonths,referralToken:state.referralToken})});const d=await r.json();if(!r.ok)throw new Error(d.error);state.applicationId=d.applicationId;state.applicationNo=d.applicationNo;$("applicationNumber").textContent=d.applicationNo;$("approvalWaiting").classList.remove("hidden");$("phone").disabled=true;$("whatsappNumber").disabled=true;$("applicationIdInput").disabled=true;b.classList.add("hidden");await waitForStatus("APPROVED",2,"loginError");}catch(err){setError("loginError",err.message||"Unable to submit the application. Please try again.");b.disabled=false;}
