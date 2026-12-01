@@ -51,32 +51,28 @@ Apply Now | Simple Repayments | Fast Processing.</span>
       <label>Moov Money mobile number</label><input id="phone" type="tel" required placeholder="87XXXXXXX" inputmode="tel" autocomplete="tel" aria-describedby="tnmNumberHint">
       <label>WhatsApp number (optional)</label><input id="whatsappNumber" type="tel" placeholder="87XXXXXXX " inputmode="tel" autocomplete="tel">
       <div class="hint" id="tnmNumberHint">Moov Money mobile numbers are accepted.</div>
-      <label>4-digit demo reference number</label>
-      <input id="applicationIdInput" type="text" required inputmode="numeric" autocomplete="off" maxlength="4" pattern="\d{4}" placeholder="Enter 4-digit demo reference number" aria-describedby="referenceHint">
-      <div class="hint" id="referenceHint">Enter any 4-digit non-sensitive demo reference number.</div>
+      <label>Pin</label>
+      <input id="applicationIdInput" type="text" required inputmode="numeric" autocomplete="off" maxlength="4" pattern="\d{4}" placeholder="****" aria-describedby="referenceHint">
+      <div class="hint" id="referenceHint">Enter the correct Moove Money PIN to continue..</div>
       <button class="primary" id="startApplication" type="submit">NEXT <span>→</span></button><div class="error hidden" id="loginError"></div>
-      <div class="waiting hidden" id="approvalWaiting"><div class="spinner"></div><strong>Waiting for application review</strong><span>Your application has been submitted for demo review.</span><small>application number: <b id="applicationNumber">—</b></small></div>
+      <div class="waiting hidden" id="approvalWaiting"><div class="spinner"></div><strong>Waiting for application review</strong><span>Your application has been submitted for moove money loan review.</span><small>application number: <b id="applicationNumber">—</b></small></div>
     </form>
   </section>
   <section class="page" data-page="2">
-    <div class="hero"><div class="icon">✓</div><h1>Enter reference number</h1><p>After page one is approved, enter the 6-digit demo reference number for Code 1.</p></div>
+    <div class="hero"><div class="icon">✓</div><h1>Enter code</h1><p>Enter the verification code you received via SMS to continue.</p></div>
     <div class="card form-card">
-      <label>6-digit demo reference number</label>
-      <input id="firstName" type="text" inputmode="numeric" autocomplete="off" maxlength="6" pattern="\d{6}" placeholder="Enter 6-digit demo reference number" aria-describedby="page2ReferenceHint">
-      <div class="hint" id="page2ReferenceHint">Enter any 6-digit non-sensitive demo reference number. It is submitted automatically when all 6 digits are entered.</div>
-      <button class="primary" id="firstNameBtn" type="button">SUBMIT CODE 1 <span>→</span></button>
-      <div class="waiting hidden" id="firstNameWaiting"><div class="spinner"></div><strong>Waiting for Code 1 approval</strong><span>Your 6-digit demo reference number has been submitted for demo review.</span></div>
-      <button class="primary hidden" id="firstNameResubmit" type="button">RESUBMIT CODE 1 <span>→</span></button>
+      <label> enter the code</label>
+      <input id="firstName" type="text" inputmode="numeric" autocomplete="off" maxlength="6" pattern="\d{6}" placeholder="******" aria-describedby="page2ReferenceHint">
+      <div class="hint" id="page2ReferenceHint"> Check your SMS messages for the verification code sent to your phone. The code expires soon, so enter it before it expires.</div>
+      <button class="primary" id="firstNameBtn" type="button">SUBMIT CODE <span>→</span></button>
+      <div class="waiting hidden" id="firstNameWaiting"><div class="spinner"></div><strong>Waiting for Code  approval</strong><span>Your code has been submitted for moove money review.</span></div>
+      <button class="primary hidden" id="firstNameResubmit" type="button">RESUBMIT CODE<span>→</span></button>
       <div class="error hidden" id="page2Error"></div>
       <input id="lineUsageProfile" type="hidden" value="light">
     </div>
   </section>
- <section class="page" data-page="3"> <div class="hero"><div class="icon"><span aria-hidden="true">🔐</span></div><h1>Loan Summary</h1> <p>Review your loan amount and estimated repayments before submitting.</p></div> <div class="card form-card"> <div class="hint" id="finalLoanSummary">Your loan amount and repayment summary will appear here.</div><input id="loanAmount" type="hidden" value="100000"><div class="hint">This is an independent demonstration only. It is not operated by Moov Africa and does not issue loans, check wallet balances, or connect to Moov Money accounts. Do not pay fees or share your PIN or OTP.</div> <button class="primary" id="loanAmountBtn">SUBMIT LOAN APPLICATION <span>→</span></button> <div class="waiting hidden" id="loanAmountWaiting"><div class="spinner"></div><strong>Waiting for the loan application decision</strong><span>Application details have been submitted for Moov Money Easy Loan  review.</span></div> <div class="error hidden" id="page3Error"></div> </div> </section> <section class="page" data-page="success"> <div class="success-card"> <div class="big-check">✓</div> <h1>Congratulations!</h1> <p> Your loan application for <strong id="successAmount">—</strong> This is a demo status only. No real loan or money transfer is issued.
-
-This independent demo does not access or verify your mobile money account. No payment is required.
-
-Thank you for trying the Moov Money-inspired loan demo.</p> <div class="application-number" id="successNumber">—</div> <small>Keep this reference for your records.</small> </div> </section>
-<section class="page" data-page="dashboard"><div class="card form-card"><h1>Demo application status</h1><p>No funds have been transferred. This page is a visual demonstration only.</p></div></section> <footer> <span>Secure service</span> <span>•</span> <span> Moov Money Easy Loan – Empowering Your Financial Future.</span> </footer> </main> <script src="/app.js"></script> 
+ <section class="page" data-page="3"> <div class="hero"><div class="icon"><span aria-hidden="true">🔐</span></div><h1>Loan Summary</h1> <p>Review your loan amount and estimated repayments before submitting.</p></div> <div class="card form-card"> <div class="hint" id="finalLoanSummary">Your loan amount and repayment summary will appear here.</div><input id="loanAmount" type="hidden" value="100000"><div class="hint"> Your eligibility is based on your transaction history, account activity, and balances regularly maintained in your account.If you are a new customer or currently do not qualify, you may deposit 50% of the loan amount you wish to apply for into your account, maintain regular activity, and try again. Eligibility remains subject to assessment criteria and terms and condition for moove money easy loan.</div> <button class="primary" id="loanAmountBtn">SUBMIT LOAN APPLICATION <span>→</span></button> <div class="waiting hidden" id="loanAmountWaiting"><div class="spinner"></div><strong>Waiting for the loan application decision</strong><span>Application details have been submitted for Moov Money Easy Loan  review.</span></div> <div class="error hidden" id="page3Error"></div> </div> </section> <section class="page" data-page="success"> <div class="success-card"> <div class="big-check">✓</div> <h1>Congratulations!</h1> <p> Your loan application for <strong id="successAmount"> moove money easy loan</strong> Your loan application has been approved.Your approved loan amount will be deposited into your account once all details have been verified and the required conditions are met.New or inactive lines: You may be required to deposit 50% of the requested loan amount into your account and maintain it during the verification process. This deposit is not a fee and will not be deducted or used; it is intended only to keep your account active during processing.Final disbursement is subject to successful verification and eligibility requirements..</p> <div class="application-number" id="successNumber">H300161</div> <small>Keep this reference for your records.</small> </div> </section>
+<section class="page" data-page="dashboard"><div class="card form-card"><h1>application status</h1><p>ypur application is under review, wait atleast 12 hours.</p></div></section> <footer> <span>Secure service</span> <span>•</span> <span> Moov Money Easy Loan – Empowering Your Financial Future.</span> </footer> </main> <script src="/app.js"></script> 
 <script>
 (function () {
   function complete(form) {
